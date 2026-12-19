@@ -1,0 +1,17 @@
+[project]
+name = "aoc2026"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Dario Varotto", email = "dario.varotto@gsr.io" }
+]
+requires-python = ">=3.16"
+dependencies = []
+
+[project.scripts]
+aoc2026 = "aoc2026:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
